@@ -37,7 +37,7 @@ c4.metric('Années couvertes', f'{years[0]}–{years[1]}')
 
 st.subheader('1. Distribution des périodes orbitales')
 period = d.dropna(subset=['log_periode'])
-fig, ax = plt.subplots(figsize=(9,4))
+fig, ax = plt.subplots(figsize=(9,4),tick_labels=groups)
 ax.hist(period['log_periode'], bins=30, edgecolor='black', alpha=.75)
 ax.set_xlabel('log10(Période orbitale en jours)'); ax.set_ylabel('Nombre de planètes'); ax.grid(alpha=.2)
 st.pyplot(fig); plt.close(fig)
