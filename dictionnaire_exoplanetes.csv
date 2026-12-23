@@ -1,0 +1,7 @@
+﻿Variable;Description;Type;Unité_modalités;Valeurs_possibles;Manquants_pct;Utilité;Remarques
+method;Méthode de détection de la planète;Catégorielle nominale;Radial Velocity, Transit, Imaging, Microlensing, etc. (10 modalités);-;0;Utile (question principale);Modalités rares (1 à 9 observations) : regroupées en « Autres » en section 5
+number;Nombre de planètes connues dans le système;Numérique discret;planètes;1 à 7;0;Secondaire;Peut dépendre de la méthode
+orbital_period;Période orbitale;Numérique continu;jours (à confirmer sur la documentation NASA);0,09 à 730 000;4,2;Utile (question principale);Très asymétrique : transformation logarithmique en section 5
+mass;Masse de la planète;Numérique continu;masses de Jupiter (à confirmer sur la documentation NASA);0 à 25;50,4;Utile (question secondaire);Masse souvent estimée à partir d'un sinus i : beaucoup de manquants
+distance;Distance de la Terre au système;Numérique continu;parsecs (à confirmer sur la documentation NASA);1,35 à 8 500;21,9;Secondaire;Dépend des méthodes d'observation
+year;Année de la découverte;Numérique discret (année);année;1989 à 2014;0;Utile (évolution dans le temps);Les découvertes deviennent nombreuses à partir de la fin des années 2000
