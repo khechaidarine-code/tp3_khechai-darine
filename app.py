@@ -45,7 +45,7 @@ st.pyplot(fig); plt.close(fig)
 st.subheader('2. Période orbitale selon la méthode de détection')
 groups = ['Transit','Vitesse radiale','Autres']
 vals = [period.loc[period.groupe_methode == g, 'log_periode'].dropna() for g in groups]
-fig, ax = plt.subplots(figsize=(9,4.5)); ax.boxplot(vals, labels=groups)
+fig, ax = plt.subplots(figsize=(9,4.5)); ax.boxplot(vals, tick_labels=groups)
 ax.set_ylabel('log10(Période orbitale en jours)'); ax.grid(axis='y', alpha=.2)
 st.pyplot(fig); plt.close(fig)
 st.dataframe(period.groupby('groupe_methode')['orbital_period'].agg(['count','median','mean']).round(2), use_container_width=True)
